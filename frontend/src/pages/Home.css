@@ -1,0 +1,77 @@
+body {
+  background-color: #FDF6F0; /* soft ivory */
+  color: #2B2B2B;
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #4B2E5B; /* deep plum */
+  color: #FDF6F0;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  padding: 30px;
+  letter-spacing: 1px;
+}
+
+button, .btn {
+  background-color: #222 !important;
+  color: #fff !important;
+  border: none;
+  border-radius: 2rem;
+  padding: 0.75rem 2rem;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1.1rem;
+  min-width: 180px;
+  text-align: center;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(34,34,34,0.08);
+  letter-spacing: 0.03em;
+  margin: 0.5rem 0.5rem 0.5rem 0;
+}
+
+button:hover, .btn:hover {
+  background-color: #444 !important;
+  box-shadow: 0 4px 16px rgba(34,34,34,0.12);
+}
+
+.card {
+  background-color: #FFF8F0; /* subtle ivory */
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.dataset-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.dataset-table th, .dataset-table td {
+  padding: 14px 16px;
+  border: 1px solid #E0D4CC;
+}
+
+.dataset-table th {
+  background-color: #4B2E5B;
+  color: #FDF6F0;
+  font-family: 'Playfair Display', serif;
+}
+
+.dataset-table tr:nth-child(even) {
+  background-color: #FFF3E6;
+}
+.dataset-table tr:hover {
+  background-color: #FDEDD6;
+}
